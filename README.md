@@ -1,4 +1,4 @@
-# mama-framework
+# mama Framework
 
 **MAMA** (Measuring Automation, Managing Autonomy) — the source of truth for what MAMA means.
 
