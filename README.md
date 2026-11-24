@@ -1,6 +1,6 @@
-# mama Framework
+# Measuring Automation, Managing Autonomy (MAMA) Framework
 
-**MAMA** (Measuring Automation, Managing Autonomy) — the source of truth for what MAMA means.
+**MAMA** — This is the source of truth for what MAMA means.
 
 **Status:** `draft` (v0.5.0) · **License:** CC-BY-4.0 · **Maintainer:** see [MAINTAINERS.md](MAINTAINERS.md)
 
